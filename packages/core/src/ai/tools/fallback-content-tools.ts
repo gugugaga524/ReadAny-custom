@@ -9,7 +9,7 @@ import { resolveChapterReference } from "../chapter-reference-resolver";
 import type { ToolDefinition } from "./tool-types";
 
 const SEARCH_TOKEN_BUDGET = 3600;
-const CHAPTER_TOKEN_BUDGET = 3200;
+const CHAPTER_TOKEN_BUDGET = 6000;
 const DEFAULT_TOC_LIMIT = 20;
 const MAX_TOC_LIMIT = 60;
 
